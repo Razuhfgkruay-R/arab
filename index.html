@@ -1,0 +1,2712 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Latihan Soal PSAS Bahasa Arab Kelas XII - PG</title>
+  <style>
+    :root {
+      --bg-base: #e0e5ec;
+      --bg-surface: #e0e5ec;
+      --text-primary: #2d3748;
+      --text-secondary: #5a677d;
+      --accent: #3b6ef6;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --heart: #e11d48;
+      --shadow-light: #ffffff;
+      --shadow-dark: #a3b1c6;
+      --neu-out: 8px 8px 16px var(--shadow-dark), -8px -8px 16px var(--shadow-light);
+      --neu-out-sm: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+      --neu-in: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+      --neu-in-sm: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-drag: none;
+      pointer-events: none;
+    }
+
+    @media print {
+      body {
+        display: none !important;
+      }
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 20px 16px 48px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Arabic Typography Helper */
+    .ar {
+      font-family: 'Traditional Arabic', 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif;
+      font-size: 1.32em;
+      line-height: 2;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    .ar-block {
+      display: block;
+      direction: rtl;
+      text-align: right;
+      font-family: 'Traditional Arabic', 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif;
+      font-size: 1.35rem;
+      line-height: 2.15;
+      margin-top: 10px;
+      padding: 12px 16px;
+      border-radius: 13px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      color: #1e293b;
+    }
+
+    .ar-passage {
+      direction: rtl;
+      text-align: right;
+      font-family: 'Traditional Arabic', 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif;
+      font-size: 1.35rem;
+      line-height: 2.2;
+      color: #1e293b;
+    }
+
+    .ar-passage p + p {
+      margin-top: 8px;
+    }
+
+    /* Header */
+    .header {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 18px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    .brand-text p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Neumorphic Buttons */
+    .neu-btn {
+      border: none;
+      outline: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.18s ease;
+    }
+
+    .neu-btn:hover {
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .neu-btn:active,
+    .neu-btn.active {
+      box-shadow: var(--neu-in-sm);
+      transform: translateY(0);
+      color: var(--accent);
+    }
+
+    .neu-btn.primary {
+      color: var(--accent);
+    }
+
+    .neu-btn.success {
+      color: var(--success);
+    }
+
+    .neu-btn.danger {
+      color: var(--danger);
+    }
+
+    .neu-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Mobile Quick Bar */
+    .mobile-toolbar {
+      display: none;
+    }
+
+    /* Layout Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Question Card */
+    .card {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .question-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    .badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .topic-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+    }
+
+    /* Reading Passage Box */
+    .passage-box {
+      display: none;
+      margin-bottom: 18px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      border-left: 3.5px solid var(--accent);
+    }
+
+    .passage-box.visible {
+      display: block;
+    }
+
+    .passage-header {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+    }
+
+    .passage-body {
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: var(--text-primary);
+      line-height: 1.7;
+    }
+
+    /* Question Image Box */
+    .question-image-box {
+      display: none;
+      margin-bottom: 18px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      text-align: center;
+    }
+
+    .question-image-box.visible {
+      display: block;
+    }
+
+    .question-image-box img {
+      max-width: 100%;
+      max-height: 230px;
+      border-radius: 10px;
+      object-fit: contain;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .image-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 18px 12px;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 22px;
+      line-height: 1.7;
+    }
+
+    /* Options List */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 24px;
+    }
+
+    .option-item {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      border: 2px solid transparent;
+      text-align: left;
+      width: 100%;
+    }
+
+    .option-item:hover:not(.locked) {
+      transform: translateX(3px);
+      color: var(--accent);
+    }
+
+    .option-item.selected {
+      box-shadow: var(--neu-in);
+      border-color: rgba(59, 110, 246, 0.45);
+      color: var(--accent);
+    }
+
+    .option-item.correct {
+      box-shadow: var(--neu-in);
+      border-color: rgba(22, 163, 74, 0.55);
+      color: var(--success);
+    }
+
+    .option-item.wrong {
+      box-shadow: var(--neu-in);
+      border-color: rgba(220, 38, 38, 0.55);
+      color: var(--danger);
+    }
+
+    .option-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .option-item.selected .option-letter,
+    .option-item.correct .option-letter,
+    .option-item.wrong .option-letter {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .option-label {
+      font-size: 0.95rem;
+      font-weight: 500;
+      flex: 1;
+      word-break: break-word;
+    }
+
+    .option-label.rtl-option {
+      text-align: right;
+      direction: rtl;
+      font-family: 'Traditional Arabic', 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif;
+      font-size: 1.32rem;
+      line-height: 1.85;
+      font-weight: 600;
+    }
+
+    .option-status-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Ready-to-Submit Banner inside Question Card */
+    .finish-prompt {
+      display: none;
+      margin-bottom: 20px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border: 1.5px solid rgba(22, 163, 74, 0.4);
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .finish-prompt.visible {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .finish-prompt-text {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Explanation Box */
+    .explanation-box {
+      display: none;
+      margin-top: 8px;
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+    }
+
+    .explanation-box.visible {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .explanation-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .formula-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .explanation-steps {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* Card Footer Nav */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .stats-box {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+    }
+
+    .stats-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .stats-title-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .drawer-close-mobile {
+      display: none;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .stats-summary {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .nav-num {
+      height: 38px;
+      border: none;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .nav-num:hover {
+      color: var(--accent);
+    }
+
+    .nav-num.current {
+      box-shadow: var(--neu-in-sm);
+      color: var(--accent);
+      border: 1.5px solid rgba(59, 110, 246, 0.5);
+    }
+
+    .nav-num.answered {
+      color: var(--accent);
+      background: #dce4f2;
+    }
+
+    .nav-num.graded-correct {
+      color: var(--success);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .nav-num.graded-wrong {
+      color: var(--danger);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    /* Dedicated Result Screen (Lihat Nilai) */
+    .result-screen {
+      display: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .result-screen.visible {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .score-circle {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .score-value {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .score-sub {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .grade-predicate {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .result-stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 18px 0 24px;
+    }
+
+    .stat-chip {
+      padding: 10px 18px;
+      border-radius: 14px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .result-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Welcome & Donation Popup Modal */
+    .popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(224, 229, 236, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .popup-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .popup-card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--bg-surface);
+      box-shadow: 12px 12px 24px var(--shadow-dark), -12px -12px 24px var(--shadow-light);
+      border-radius: 26px;
+      padding: 26px 22px;
+      text-align: center;
+      position: relative;
+      transform: scale(0.95);
+      transition: transform 0.25s ease;
+    }
+
+    .popup-overlay.open .popup-card {
+      transform: scale(1);
+    }
+
+    .popup-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      border: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .popup-close-btn:hover {
+      color: var(--danger);
+    }
+
+    .popup-close-btn:active {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .popup-badge-love {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      margin-top: 10px;
+    }
+
+    .popup-badge-love svg {
+      color: var(--heart);
+      flex-shrink: 0;
+    }
+
+    .popup-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .popup-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .qr-frame {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 18px;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .qr-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .qr-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 10px;
+    }
+
+    .popup-action-btn {
+      width: 100%;
+      justify-content: center;
+      padding: 12px 18px;
+      font-size: 0.92rem;
+      color: var(--accent);
+      border-radius: 14px;
+    }
+
+    /* Security Guard Overlay (Anti-Inspect) */
+    .security-shield {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: var(--bg-base);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .security-shield.active {
+      display: flex;
+    }
+
+    .security-box {
+      max-width: 380px;
+      padding: 28px 24px;
+      border-radius: 24px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* =========================================================
+       MOBILE RESPONSIVE & THUMB-FRIENDLY ERGONOMICS (< 900px)
+       ========================================================= */
+    @media (max-width: 900px) {
+      body {
+        padding: 14px 12px 96px;
+      }
+
+      .header {
+        padding: 14px 16px;
+        border-radius: 18px;
+        margin-bottom: 14px;
+      }
+
+      .brand-icon {
+        width: 40px;
+        height: 40px;
+      }
+
+      .brand-text h1 {
+        font-size: 1.02rem;
+      }
+
+      .brand-text p {
+        font-size: 0.75rem;
+      }
+
+      .header-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+
+      .header-actions .neu-btn {
+        padding: 9px 8px;
+        font-size: 0.76rem;
+        gap: 5px;
+      }
+
+      .mobile-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-out-sm);
+        border-radius: 16px;
+        padding: 10px 14px;
+        margin-bottom: 14px;
+      }
+
+      .mobile-progress-info {
+        flex: 1;
+      }
+
+      .mobile-progress-top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: var(--text-secondary);
+        margin-bottom: 5px;
+      }
+
+      .mobile-progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-in-sm);
+        overflow: hidden;
+      }
+
+      .mobile-progress-bar-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+        border-radius: 999px;
+        transition: width 0.3s ease;
+      }
+
+      .main-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .card {
+        padding: 18px 16px;
+        border-radius: 18px;
+        box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+      }
+
+      .ar-passage,
+      .ar-block {
+        font-size: 1.22rem;
+        line-height: 2;
+      }
+
+      .question-text {
+        font-size: 0.98rem;
+        line-height: 1.65;
+        margin-bottom: 18px;
+      }
+
+      .options-list {
+        gap: 11px;
+        margin-bottom: 16px;
+      }
+
+      .option-item {
+        padding: 12px 13px;
+        gap: 11px;
+        border-radius: 13px;
+      }
+
+      .option-item:hover:not(.locked) {
+        transform: none;
+      }
+
+      .option-letter {
+        width: 30px;
+        height: 30px;
+        font-size: 0.82rem;
+        border-radius: 9px;
+      }
+
+      .option-label {
+        font-size: 0.9rem;
+      }
+
+      .option-label.rtl-option {
+        font-size: 1.2rem;
+      }
+
+      .card-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 900;
+        background: rgba(224, 229, 236, 0.94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+        border-top: 1px solid rgba(163, 177, 198, 0.45);
+        box-shadow: 0 -4px 16px rgba(163, 177, 198, 0.35);
+        display: grid;
+        grid-template-columns: 1fr 1.1fr 1.15fr;
+        gap: 8px;
+      }
+
+      .card-footer .neu-btn {
+        padding: 11px 8px;
+        font-size: 0.8rem;
+        border-radius: 12px;
+      }
+
+      .sidebar {
+        position: fixed;
+        inset: 0;
+        z-index: 9500;
+        background: rgba(224, 229, 236, 0.85);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        padding: 16px;
+        justify-content: flex-end;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.22s ease, visibility 0.22s ease;
+      }
+
+      .sidebar.mobile-open {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .sidebar .stats-box:first-child {
+        display: none;
+      }
+
+      .sidebar .stats-box:last-child {
+        max-height: 75vh;
+        overflow-y: auto;
+        border-radius: 24px;
+        padding: 20px 16px;
+      }
+
+      .drawer-close-mobile {
+        display: inline-flex;
+        padding: 6px 10px;
+        font-size: 0.78rem;
+      }
+
+      .nav-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 8px;
+      }
+
+      .nav-num {
+        height: 40px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+  <!-- Security Guard Overlay -->
+  <div class="security-shield" id="securityShield">
+    <div class="security-box">
+      <div class="brand-icon" style="margin: 0 auto 14px; color: var(--danger);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+      </div>
+      <h2 style="font-size: 1.1rem; margin-bottom: 6px;">Akses Inspeksi Dibatasi</h2>
+      <p style="font-size: 0.85rem; color: var(--text-secondary);">
+        Halaman ini dilindungi oleh sistem keamanan Razuhfgkruay. Tutup panel inspeksi untuk melanjutkan latihan.
+      </p>
+    </div>
+  </div>
+
+  <!-- Pop-up Sambutan & QR Donasi -->
+  <div class="popup-overlay" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="popupHeading">
+    <div class="popup-card">
+      <button type="button" class="popup-close-btn" id="btnClosePopup" aria-label="Tutup pop-up">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="popup-badge-love">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+        <span>Dibuat dengan cinta oleh Razuhfgkruay</span>
+      </div>
+
+      <h2 class="popup-title" id="popupHeading">Dukung Razuhfgkruay</h2>
+      <p class="popup-subtitle">Pindai kode QR di bawah ini jika ingin memberikan sepiring Indomie.</p>
+
+      <div class="qr-frame">
+        <img
+          src="qr-qris.jpeg"
+          alt="QR Code Donasi Razuhfgkruay"
+          draggable="false"
+          onerror="this.style.display='none'; document.getElementById('qrFallbackBox').style.display='flex';"
+        />
+        <div class="qr-fallback" id="qrFallbackBox">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v3h-3"></path>
+            <path d="M14 20h3"></path>
+            <path d="M20 20h.01"></path>
+          </svg>
+          <span>Letakkan file <strong>qr-qris.jpeg</strong> di folder yang sama</span>
+        </div>
+      </div>
+
+      <button type="button" class="neu-btn popup-action-btn" id="btnStartQuiz">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+        <span>Mulai Latihan Soal</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container" id="appRoot">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <line x1="9" y1="7" x2="16" y2="7"></line>
+            <line x1="9" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Latihan PSAS Bahasa Arab XII</h1>
+          <p>50 Soal &bull; Qira'ah, Dhamir Muttashil, Nashab Fi'il Mudhari' &amp; Mufradat</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="neu-btn" id="btnOpenDonate" title="Buka QR Donasi & Kredit">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v6h-6"></path>
+          </svg>
+          <span>QR Donasi</span>
+        </button>
+
+        <button type="button" class="neu-btn" id="btnToggleStudy" title="Tampilkan atau sembunyikan kunci & pembahasan">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span id="studyBtnLabel">Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn success" id="btnHeaderGrade">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span id="headerGradeLabel">Lihat Nilai</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Quick Toolbar -->
+    <div class="mobile-toolbar" id="mobileToolbar">
+      <div class="mobile-progress-info">
+        <div class="mobile-progress-top">
+          <span id="mobileAnsweredLabel">0 / 50 Terjawab</span>
+          <span id="mobilePercentLabel">0%</span>
+        </div>
+        <div class="mobile-progress-bar">
+          <div class="mobile-progress-bar-fill" id="mobileProgressFill"></div>
+        </div>
+      </div>
+      <button type="button" class="neu-btn primary" id="btnOpenNavDrawer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7"></rect>
+          <rect x="14" y="3" width="7" height="7"></rect>
+          <rect x="14" y="14" width="7" height="7"></rect>
+          <rect x="3" y="14" width="7" height="7"></rect>
+        </svg>
+        <span>Nomor</span>
+      </button>
+    </div>
+
+    <!-- Dedicated Result Screen (Lihat Nilai) -->
+    <section class="result-screen" id="resultScreen">
+      <div class="score-circle">
+        <span class="score-value" id="scoreValue">0</span>
+        <span class="score-sub">Nilai Akhir</span>
+      </div>
+      <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
+      <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan Soal</h2>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta pembahasan setiap soal, atau ulangi latihan dengan urutan kelompok soal dan pilihan acak baru.
+      </p>
+
+      <div class="result-stats-row">
+        <div class="stat-chip" style="color: var(--success);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span id="correctCount">0 Benar</span>
+        </div>
+        <div class="stat-chip" style="color: var(--danger);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <span id="wrongCount">0 Salah</span>
+        </div>
+        <div class="stat-chip" style="color: var(--warning);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <span id="emptyCount">0 Kosong</span>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="neu-btn primary" id="btnReviewAnswers">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span>Tinjau Jawaban &amp; Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn danger" id="btnResetFromResult">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+          <span>Ulangi &amp; Acak Soal</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Quiz Content -->
+    <main class="main-grid" id="quizMainGrid">
+      <!-- Question Container -->
+      <section class="card">
+        <div class="question-meta">
+          <span class="badge" id="questionBadge">Soal 1 dari 50</span>
+          <span class="topic-tag" id="questionTopic">Qira'ah &amp; Hiwar</span>
+        </div>
+
+        <!-- Reading Passage Box (Automatically shown for reading/dialogue clusters) -->
+        <div class="passage-box" id="passageBox">
+          <div class="passage-header" id="passageHeader">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span id="passageTitle">Teks Bacaan</span>
+          </div>
+          <div class="passage-body" id="passageBody"></div>
+        </div>
+
+        <!-- Question Image Box (Automatically shown for image-based items) -->
+        <div class="question-image-box" id="questionImageBox">
+          <img id="questionImageEl" src="" alt="Ilustrasi Soal" draggable="false" />
+          <div class="image-fallback" id="questionImageFallback">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+            <span id="questionImageHint"></span>
+          </div>
+        </div>
+
+        <div class="question-text" id="questionText"></div>
+
+        <div class="options-list" id="optionsList"></div>
+
+        <!-- Banner otomatis muncul ketika semua soal terjawab / di soal terakhir -->
+        <div class="finish-prompt" id="finishPrompt">
+          <div class="finish-prompt-text" id="finishPromptText">
+            Semua soal telah dijawab. Siap melihat nilai akhir?
+          </div>
+          <button type="button" class="neu-btn success" id="btnPromptSeeScore">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Lihat Nilai Sekarang</span>
+          </button>
+        </div>
+
+        <div class="explanation-box" id="explanationBox">
+          <div class="explanation-header">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>Kaidah Kunci &amp; Pembahasan</span>
+          </div>
+          <div class="formula-pill" id="formulaText"></div>
+          <div class="explanation-steps" id="explanationSteps"></div>
+        </div>
+
+        <div class="card-footer">
+          <button type="button" class="neu-btn" id="btnPrev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+
+          <button type="button" class="neu-btn primary" id="btnCheckSingle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>Kunci &amp; Bahas</span>
+          </button>
+
+          <button type="button" class="neu-btn" id="btnNext">
+            <span id="btnNextLabel">Selanjutnya</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Sidebar Navigator (Drawer on Mobile) -->
+      <aside class="sidebar" id="sidebarDrawer">
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+              <span>Progres Pengerjaan</span>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="stats-summary">
+            <span id="answeredLabel">0 / 50 Terjawab</span>
+            <span id="percentLabel">0%</span>
+          </div>
+        </div>
+
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+              <span>Navigasi Nomor Soal</span>
+            </div>
+            <button type="button" class="neu-btn danger drawer-close-mobile" id="btnCloseNavDrawer">
+              <span>Tutup</span>
+            </button>
+          </div>
+          <div class="nav-grid" id="navGrid"></div>
+          <div style="margin-top: 16px; display: flex; gap: 10px;">
+            <button type="button" class="neu-btn success" id="btnDrawerSeeScore" style="flex: 1;">
+              <span>Lihat Nilai</span>
+            </button>
+            <button type="button" class="neu-btn danger" id="btnDrawerReset" style="flex: 1;">
+              <span>Acak Ulang</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =========================================================
+         ANTI-COPY, ANTI-INSPECT & ANTI-DOWNLOAD PROTECTION
+         ========================================================= */
+      document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+      });
+
+      ["copy", "cut", "paste", "dragstart", "selectstart"].forEach(function (evt) {
+        document.addEventListener(evt, function (e) {
+          e.preventDefault();
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        const key = (e.key || "").toUpperCase();
+        const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+        if (
+          e.key === "F12" ||
+          (ctrlOrMeta && e.shiftKey && (key === "I" || key === "J" || key === "C" || key === "K")) ||
+          (ctrlOrMeta && (key === "U" || key === "S" || key === "P" || key === "C" || key === "A" || key === "X"))
+        ) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, true);
+
+      const shieldEl = document.getElementById("securityShield");
+      function detectDevTools() {
+        const isDesktop = window.innerWidth > 900 && !("ontouchstart" in window);
+        if (!isDesktop) return;
+        const widthDiff = window.outerWidth - window.innerWidth > 170;
+        const heightDiff = window.outerHeight - window.innerHeight > 170;
+        if (widthDiff || heightDiff) {
+          shieldEl.classList.add("active");
+        } else {
+          shieldEl.classList.remove("active");
+        }
+      }
+      window.addEventListener("resize", detectDevTools);
+      setInterval(detectDevTools, 1200);
+
+      /* =========================================================
+         TEKS BACAAN & DIALOG TERKELOMPOK (PASSAGES)
+         ========================================================= */
+      const passages = {
+        alAzharMonolog: {
+          title: "النَّصُّ الْقِرَائِيُّ — Perkuliahan di Universitas Al-Azhar (3 Soal)",
+          html: "<div class='ar-passage'><p>تَبْدَأُ الْمُحَاضَرَةُ فِي الْقَاعَةِ وَقَدْ حَضَرَ الْمُحَاضِرُ. أَحْمَدُ وَأَصْدِقَاؤُهُ يَسْتَمِعُوْنَ إِلَى الدُّرُوْسِ. هُمْ يُنَاقِشُوْنَ وَيَتَمَتَّعُوْنَ بِطَرْحِ الْأَسْئِلَةِ حَوْلَ الدُّرُوْسِ الَّتِي لَا يَفْهَمُوْنَهَا. يَجْتَهِدُ كُلُّ طَالِبٍ وَلَا يَتَكَاسَلُ فِيْهَا، لِأَنَّ جَامِعَةَ الْأَزْهَرِ تُعَلِّمُ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَطَلَبِ الْعِلْمِ حَيْثُ تُعْقَدُ الْاِمْتِحَانَاتُ وَالْاِخْتِبَارَاتُ بِنِظَامٍ وَانْتِظَامٍ شَدِيْدٍ حَتَّى تَخَرَّجَ فِيْهَا الْعُلَمَاءُ الْعَامِلُوْنَ فِي نَشْرِ الْفَضْلِ وَالْحِكْمَةِ إِلَى جَمِيْعِ الْأَقْطَارِ الْإِسْلَامِيَّةِ.</p></div>"
+        },
+        hiwarMahasiswa: {
+          title: "الْحِوَارُ — Perkenalan Mahasiswa Baru Al-Azhar (2 Soal)",
+          html: "<div class='ar-passage'><p>جَعْفَر : صَبَاحُ الْخَيْرِ، يَا أَخِي!</p><p>سَلْمَان : صَبَاحُ النُّوْرِ!</p><p>جَعْفَر : هَلْ أَنْتَ طَالِبٌ بِجَامِعَةِ الْأَزْهَرِ؟</p><p>سَلْمَان : نَعَمْ، أَنَا طَالِبٌ بِجَامِعَةِ الْأَزْهَرِ.</p><p>جَعْفَر : فِي أَيِّ كُلِّيَّةٍ تَدْرُسُ؟</p><p>سَلْمَان : أَدْرُسُ فِي كُلِّيَّةِ الطِّبِّ. وَمَنْ أَنْتَ؟</p><p>جَعْفَر : أَنَا طَالِبٌ جَدِيْدٌ بِجَامِعَةِ الْأَزْهَرِ، وَأَدْرُسُ فِي كُلِّيَّةِ التَّرْبِيَةِ.</p></div>"
+        }
+      };
+
+      /* =========================================================
+         BANK SOAL PSAS BAHASA ARAB KELAS XII (50 SOAL PG)
+         k = kunci terenkripsi: (idx + 7) * 3
+         ========================================================= */
+      const encodeKey = (idx) => (idx + 7) * 3;
+      const decodeKey = (code) => Math.round(code / 3) - 7;
+
+      const questionGroups = [
+        // KELOMPOK 1: Teks Monolog Perkuliahan di Al-Azhar (Kisi-kisi No. 3-5)
+        {
+          groupId: "monolog-al-azhar",
+          shuffleWithin: false,
+          items: [
+            {
+              topic: "Qira'ah — Perkuliahan Al-Azhar",
+              passageKey: "alAzharMonolog",
+              q: "Berdasarkan teks monolog tentang perkuliahan di Universitas Al-Azhar di atas, semua pernyataan berikut benar, <strong>kecuali</strong> ....",
+              options: [
+                "تَبْدَأُ الْمُحَاضَرَةُ فِي الْقَاعَةِ",
+                "لَا يَجْتَهِدُ كُلُّ طَالِبٍ وَيَتَكَاسَلُ",
+                "تُعَلِّمُ جَامِعَةُ الْأَزْهَرِ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَطَلَبِ الْعِلْمِ",
+                "تُعْقَدُ الْاِمْتِحَانَاتُ وَالْاِخْتِبَارَاتُ بِنِظَامٍ شَدِيْدٍ",
+                "تَخَرَّجَ فِيْهَا الْعُلَمَاءُ فِي نَشْرِ الْفَضْلِ وَالْحِكْمَةِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Pemahaman Isi Teks (Pernyataan yang Tidak Sesuai)",
+              steps: "Di dalam teks tertulis <span class='ar'>يَجْتَهِدُ كُلُّ طَالِبٍ وَلَا يَتَكَاسَلُ فِيْهَا</span> (Setiap mahasiswa bersungguh-sungguh dan tidak bermalas-malasan di dalamnya). Pernyataan <span class='ar'>لَا يَجْتَهِدُ كُلُّ طَالِبٍ وَيَتَكَاسَلُ</span> bermakna kebalikannya (tidak bersungguh-sungguh dan bermalas-malasan), sehingga pernyataan itulah yang <strong>tidak sesuai</strong> dengan isi teks."
+            },
+            {
+              topic: "Qira'ah — Perkuliahan Al-Azhar",
+              passageKey: "alAzharMonolog",
+              q: "Berdasarkan teks tersebut, bagaimana sikap Ahmad dan teman-temannya saat perkuliahan berlangsung (<span class='ar'>كَيْفَ يَكُوْنُ أَحْمَدُ وَأَصْدِقَاؤُهُ عِنْدَ الْمُحَاضَرَةِ؟</span>)?",
+              options: [
+                "هُمْ يَتَكَاسَلُوْنَ عِنْدَ الْمُحَاضَرَةِ",
+                "هُمْ يَلْعَبُوْنَ عِنْدَ الْمُحَاضَرَةِ",
+                "هُمْ يُنَاقِشُوْنَ وَيَتَمَتَّعُوْنَ بِطَرْحِ الْأَسْئِلَةِ",
+                "هُمْ يَغِيْبُوْنَ عِنْدَ الْمُحَاضَرَةِ",
+                "هُمْ لَا يَسْتَمِعُوْنَ إِلَى الدَّرْسِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Pemahaman Detail Aktivitas Tokoh dalam Teks",
+              steps: "Kalimat kedua dan ketiga pada teks secara eksplisit menyebutkan: <span class='ar'>هُمْ يُنَاقِشُوْنَ وَيَتَمَتَّعُوْنَ بِطَرْحِ الْأَسْئِلَةِ حَوْلَ الدُّرُوْسِ الَّتِي لَا يَفْهَمُوْنَهَا</span> (Mereka berdiskusi dan menikmati mengajukan pertanyaan seputar pelajaran yang belum mereka pahami)."
+            },
+            {
+              topic: "Qira'ah — Perkuliahan Al-Azhar",
+              passageKey: "alAzharMonolog",
+              q: "Alasan mengapa setiap mahasiswa di Universitas Al-Azhar bersungguh-sungguh (<span class='ar'>لِمَاذَا يَجْتَهِدُ كُلُّ طَالِبٍ فِي جَامِعَةِ الْأَزْهَرِ؟</span>) adalah ....",
+              options: [
+                "لِأَنَّهَا تُعَلِّمُ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَتَرْكِ الْمَعَاصِي",
+                "لِأَنَّهَا تُعَلِّمُ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَكَسْبِ الرِّزْقِ",
+                "لِأَنَّهَا تُعَلِّمُ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَطَلَبِ الْعِلْمِ",
+                "لِأَنَّهَا تُعَلِّمُ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَطَلَبِ النَّصِيْحَةِ",
+                "لِأَنَّهَا تُعَلِّمُ الْجِدِّيَّةَ فِي الدَّعْوَةِ وَطَلَبِ الْعِلْمِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Identifikasi Hubungan Sebab-Akibat (لِأَنَّ)",
+              steps: "Pada teks dijelaskan alasan kesungguhan mahasiswa dengan kata penghubung <span class='ar'>لِأَنَّ</span> (karena): <span class='ar'>لِأَنَّ جَامِعَةَ الْأَزْهَرِ تُعَلِّمُ الْجِدِّيَّةَ فِي التَّعَلُّمِ وَطَلَبِ الْعِلْمِ</span> (karena Universitas Al-Azhar mengajarkan keseriusan dalam belajar dan menuntut ilmu)."
+            }
+          ]
+        },
+
+        // KELOMPOK 2: Dialog Perkenalan Mahasiswa Baru (Kisi-kisi No. 6-7)
+        {
+          groupId: "hiwar-mahasiswa",
+          shuffleWithin: false,
+          items: [
+            {
+              topic: "Hiwar — Identitas Mahasiswa",
+              passageKey: "hiwarMahasiswa",
+              q: "Lengkapilah bagian rumpang pada dialog identitas mahasiswa berikut sesuai bacaan di atas!<div class='ar-block'>جَعْفَر : هَلْ أَنْتَ طَالِبٌ بِجَامِعَةِ الْأَزْهَرِ؟<br>سَلْمَان : ....</div>",
+              options: [
+                "نَعَمْ، أَنَا مُحَاضِرٌ بِجَامِعَةِ الْأَزْهَرِ",
+                "نَعَمْ، أَنَا طَالِبٌ بِجَامِعَةِ الْأَزْهَرِ",
+                "لَا، بَلْ أَنَا مُحَاضِرٌ بِجَامِعَةِ الْأَزْهَرِ",
+                "نَعَمْ، أَنَا طَالِبٌ بِجَامِعَةِ هَارْفَرْد",
+                "لَا، بَلْ أَنَا طَالِبٌ بِجَامِعَةِ هَارْفَرْد"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Melengkapi Dialog (Istifham dengan هَلْ)",
+              steps: "Pada baris keempat teks dialog, ketika Ja'far bertanya apakah Salman mahasiswa di Universitas Al-Azhar (<span class='ar'>هَلْ أَنْتَ طَالِبٌ بِجَامِعَةِ الْأَزْهَرِ؟</span>), Salman menjawab dengan membenarkannya: <span class='ar'>نَعَمْ، أَنَا طَالِبٌ بِجَامِعَةِ الْأَزْهَرِ</span> (Ya, saya mahasiswa di Universitas Al-Azhar)."
+            },
+            {
+              topic: "Hiwar — Perkenalan Mahasiswa Baru",
+              passageKey: "hiwarMahasiswa",
+              q: "Berdasarkan dialog perkenalan mahasiswa baru di atas, di fakultas manakah Ja'far belajar (<span class='ar'>فِي أَيِّ كُلِّيَّةٍ يَدْرُسُ جَعْفَر؟</span>)?",
+              options: [
+                "فِي كُلِّيَّةِ الطِّبِّ",
+                "فِي كُلِّيَّةِ التَّرْبِيَةِ",
+                "فِي كُلِّيَّةِ أُصُوْلِ الدِّيْنِ",
+                "فِي كُلِّيَّةِ الدِّرَاسَاتِ الْإِسْلَامِيَّةِ",
+                "فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Pemahaman Informasi Spesifik dalam Dialog",
+              steps: "Perhatikan kalimat terakhir yang diucapkan Ja'far: <span class='ar'>أَنَا طَالِبٌ جَدِيْدٌ بِجَامِعَةِ الْأَزْهَرِ، وَأَدْرُسُ فِي كُلِّيَّةِ التَّرْبِيَةِ</span> (Saya mahasiswa baru di Universitas Al-Azhar, dan saya belajar di Fakultas Tarbiyah/Pendidikan). Sedangkan <span class='ar'>كُلِّيَّةِ الطِّبِّ</span> adalah fakultas milik Salman."
+            }
+          ]
+        },
+
+        // KELOMPOK 3: Pengucapan & Mufradat Bergambar (Kisi-kisi No. 1, 2, 46, 47, 48, 49, 50)
+        {
+          groupId: "istima-mufradat-gambar",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Istima' & Pelafalan Kosakata",
+              q: "Perhatikan kosakata Arab berharakat berikut: <span class='ar'>يُنَاقِشُ</span>. Transliterasi pengucapan yang paling tepat untuk kata tersebut adalah ....",
+              options: [
+                "yunāqisyu",
+                "yunaqisu",
+                "yunākisyu",
+                "yuunaqis",
+                "yunakisy"
+              ],
+              k: encodeKey(0),
+              formula: "Pelafalan Huruf Qaf (ق), Mad Alif (ا), dan Syin (ش)",
+              steps: "Huruf <span class='ar'>يُ</span> dibaca <i>yu</i>, <span class='ar'>نَا</span> memiliki mad alif sehingga dibaca panjang <i>nā</i>, <span class='ar'>قِ</span> menggunakan huruf <i>qaf</i> dibaca <i>qi</i>, dan <span class='ar'>شُ</span> menggunakan huruf <i>syin</i> dibaca <i>syu</i>. Jadi pelafalannya adalah <strong>yunāqisyu</strong> (artinya: dia sedang berdiskusi)."
+            },
+            {
+              topic: "Mufradat Bergambar — Profesi Kampus",
+              imageSrc: "soal-no-2.jpeg",
+              imageHint: "Letakkan gambar soal no 2 (Dosen/Pengajar Universitas) dengan nama file: soal-no-2.jpeg",
+              q: "Perhatikan gambar seorang pengajar/dosen laki-laki di ruang perkuliahan universitas (seperti pada buku teks Uji Kompetensi No. 2). Kosakata Arab yang sesuai dengan gambar tersebut adalah ....",
+              options: [
+                "طَبِيْبٌ",
+                "مُوَظَّفٌ",
+                "تَاجِرٌ",
+                "مُحَاضِرٌ",
+                "طَالِبٌ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(3),
+              formula: "Kosakata Profesi di Perguruan Tinggi",
+              steps: "Arti masing-masing kosakata: <span class='ar'>طَبِيْبٌ</span> (dokter), <span class='ar'>مُوَظَّفٌ</span> (pegawai), <span class='ar'>تَاجِرٌ</span> (pedagang), <span class='ar'>مُحَاضِرٌ</span> (dosen/pengajar perguruan tinggi), dan <span class='ar'>طَالِبٌ</span> (mahasiswa). Jadi jawaban yang sesuai adalah <span class='ar'>مُحَاضِرٌ</span>."
+            },
+            {
+              topic: "Istima' & Pelafalan Kosakata Internasional",
+              q: "Perhatikan kosakata Arab berharakat berikut: <span class='ar'>التَّأْشِيْرَةُ</span>. Pengucapan yang benar dari kata tersebut adalah ....",
+              options: [
+                "At-ta'syīratu",
+                "At-tasyīratu",
+                "At-ta'sīratu",
+                "At-ta'syirātu",
+                "At-ta'syīrotu"
+              ],
+              k: encodeKey(0),
+              formula: "Pelafalan Alif Lam Syamsiyah, Hamzah Sukun, dan Mad Ya'",
+              steps: "Huruf <span class='ar'>الـ</span> bertemu <span class='ar'>تَّ</span> dibaca melebur (<i>At-ta</i>), diikuti hamzah sukun (<span class='ar'>أْ</span>) yang dibaca hamzah mati (<i>'</i>), lalu <span class='ar'>شِيْ</span> dibaca panjang (<i>syī</i>), dan diakhiri <span class='ar'>رَةُ</span> (<i>ratu</i>). Sehingga dibaca <strong>At-ta'syīratu</strong> (artinya: visa)."
+            },
+            {
+              topic: "Mufradat Bergambar — Area Publik Internasional",
+              imageSrc: "soal-no-47.jpeg",
+              imageHint: "Letakkan gambar soal no 47 (Kantor Kedutaan / Bendera Diplomatik) dengan nama file: soal-no-47.jpeg",
+              q: "Perhatikan gambar gedung perwakilan diplomatik dengan bendera dua negara (seperti pada teks <em>Al-'Amalu fis Sifārah</em>). Kosakata Arab yang paling tepat untuk tempat tersebut adalah ....",
+              options: [
+                "الْمَطَارُ",
+                "السِّفَارَةُ",
+                "الْمُسْتَشْفَى",
+                "الْجَامِعَةُ",
+                "الْمَكْتَبَةُ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Kosakata Tempat Layanan Publik Internasional",
+              steps: "Arti kosakata tempat tersebut: <span class='ar'>الْمَطَارُ</span> (bandara), <span class='ar'>السِّفَارَةُ</span> (kedutaan besar), <span class='ar'>الْمُسْتَشْفَى</span> (rumah sakit), <span class='ar'>الْجَامِعَةُ</span> (universitas), dan <span class='ar'>الْمَكْتَبَةُ</span> (perpustakaan). Karena menggambarkan kantor kedutaan, jawabannya adalah <span class='ar'>السِّفَارَةُ</span>."
+            },
+            {
+              topic: "Kalam — Dialog Area Publik Internasional",
+              q: "Lengkapilah dialog rumpang tentang penyerahan paspor di kantor imigrasi/bandara berikut ini!<div class='ar-block'>الْمُوَظَّفُ : مِنْ فَضْلِكَ، أَعْطِنِيْ جَوَازَ السَّفَرِ وَالتَّأْشِيْرَةَ!<br>الْمُسَافِرُ : ....</div>",
+              options: [
+                "إِلَى اللِّقَاءِ، مَعَ السَّلَامَةِ",
+                "عَفْوًا، لَا أَعْرِفُ",
+                "تَفَضَّلْ، هَذَا هُوَ جَوَازُ السَّفَرِ وَالتَّأْشِيْرَةُ",
+                "صَبَاحُ الْخَيْرِ يَا أُسْتَاذُ",
+                "أَنَا طَالِبٌ جَدِيْدٌ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Ungkapan Penyerahan Dokumen Resmi (تَفَضَّلْ)",
+              steps: "Petugas (<span class='ar'>الْمُوَظَّفُ</span>) meminta: <i>\"Tolong berikan saya paspor (<span class='ar'>جَوَازَ السَّفَرِ</span>) dan visa (<span class='ar'>التَّأْشِيْرَةَ</span>)!\"</i>. Respons paling sopan dan tepat saat menyerahkan dokumen adalah <span class='ar'>تَفَضَّلْ، هَذَا هُوَ جَوَازُ السَّفَرِ وَالتَّأْشِيْرَةُ</span> (Silakan, ini dia paspor dan visanya)."
+            },
+            {
+              topic: "Kalam — Ungkapan Sopan Santun Internasional",
+              q: "Ketika seseorang mengucapkan terima kasih kepada kita dengan ungkapan <span class='ar'>شُكْرًا جَزِيْلًا</span> (terima kasih banyak), maka jawaban yang paling tepat adalah ....",
+              options: [
+                "صَبَاحُ النُّوْرِ",
+                "عَفْوًا",
+                "أَهْلًا وَسَهْلًا",
+                "وَعَلَيْكُمُ السَّلَامُ",
+                "بِالتَّوْفِيْقِ وَالنَّجَاحِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Respon Ungkapan Terima Kasih (الشُّكْرُ)",
+              steps: "Ungkapan <span class='ar'>عَفْوًا</span> (sama-sama / terima kasih kembali) adalah jawaban baku untuk membalas ucapan <span class='ar'>شُكْرًا جَزِيْلًا</span>. Adapun <span class='ar'>صَبَاحُ النُّوْرِ</span> adalah balasan selamat pagi, dan <span class='ar'>أَهْلًا وَسَهْلًا</span> adalah ucapan selamat datang."
+            },
+            {
+              topic: "Istima' & Pelafalan Kosakata Internasional",
+              q: "Perhatikan kosakata Arab berharakat berikut: <span class='ar'>الْمُفَاوَضَاتُ</span>. Pengucapan yang benar dari kosakata tersebut adalah ....",
+              options: [
+                "Al-mufāwadhātu",
+                "Al-mafāwadhātu",
+                "Al-mufāwidhātu",
+                "Al-mufawadhātu",
+                "Al-mufāwadhatu"
+              ],
+              k: encodeKey(0),
+              formula: "Pelafalan Alif Lam Qamariyah & Dua Mad Alif",
+              steps: "Huruf <span class='ar'>الْـ</span> dibaca jelas <i>Al</i>, <span class='ar'>مُ</span> dibaca <i>mu</i>, <span class='ar'>فَا</span> dibaca panjang <i>fā</i>, <span class='ar'>وَ</span> dibaca <i>wa</i>, <span class='ar'>ضَا</span> dibaca panjang <i>dhā</i>, dan <span class='ar'>تُ</span> dibaca <i>tu</i>. Sehingga pelafalan yang tepat adalah <strong>Al-mufāwadhātu</strong> (artinya: perundingan/negosiasi)."
+            }
+          ]
+        },
+
+        // KELOMPOK 4: Kaidah Dhamir Muttashil lil Maf'ul (Kisi-kisi No. 8-17)
+        {
+          groupId: "dhamir-muttashil",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Qawa'id — Dhamir Muttashil",
+              q: "Dalam tata bahasa Arab, yang dimaksud dengan <em>Dhamir Muttashil</em> (<span class='ar'>الضَّمِيْرُ الْمُتَّصِلُ</span>) adalah ....",
+              options: [
+                "Kata ganti yang ditulis terpisah dan dapat berdiri sendiri di awal kalimat",
+                "Kata ganti yang menempel secara langsung pada kata lain dan tidak bisa berdiri sendiri",
+                "Kata kerja lampau yang menunjukkan pelaku orang ketiga tunggal",
+                "Huruf yang mengubah harakat akhir kata kerja menjadi fathah",
+                "Kata benda yang menunjukkan tempat terjadinya suatu pekerjaan"
+              ],
+              k: encodeKey(1),
+              formula: "Definisi Dhamir Muttashil (Kata Ganti Bersambung)",
+              steps: "Secara bahasa <i>muttashil</i> berarti bersambung. Maka <i>Dhamir Muttashil</i> adalah kata ganti yang wajib melekat/bersambung langsung dengan kata lain (baik <i>isim</i>, <i>fi'il</i>, maupun huruf) dan tidak dapat berdiri sendiri."
+            },
+            {
+              topic: "Qawa'id — Dhamir Muttashil lil Maf'ul",
+              q: "Pengertian yang tepat dari <em>Dhamir Muttashil lil Maf'ul</em> (<span class='ar'>الضَّمِيْرُ الْمُتَّصِلُ لِلْمَفْعُوْلِ</span>) adalah ....",
+              options: [
+                "Kata ganti yang menempel pada huruf jar sebagai keterangan tempat",
+                "Kata ganti terpisah yang berkedudukan sebagai subjek (pelaku)",
+                "Kata ganti bersambung yang menempel di akhir kata kerja (fi'il) dan berfungsi sebagai objek",
+                "Kata ganti yang bersambung dengan isim dan berfungsi sebagai pemilik (mudhaf ilaih)",
+                "Kata kerja bantu yang menunjukkan waktu sedang atau akan datang"
+              ],
+              k: encodeKey(2),
+              formula: "Konsep Dasar Dhamir Muttashil lil Maf'ul",
+              steps: "<i>Dhamir Muttashil lil Maf'ul</i> adalah kata ganti (dhamir) yang menempel langsung di akhir kata kerja (<i>fi'il madhi</i> maupun <i>mudhari'</i>) dan berperan sebagai objek penderita (<i>maf'ul bih</i>) dari tindakan tersebut."
+            },
+            {
+              topic: "Qawa'id — Kedudukan I'rab Dhamir Muttashil lil Maf'ul",
+              q: "Dalam struktur kalimat bahasa Arab, kedudukan <em>i'rab</em> dari <em>dhamir muttashil lil maf'ul</em> selamanya menempati posisi sebagai ....",
+              options: [
+                "Fa'il (Subjek / Pelaku)",
+                "Mubtada' (Pokok kalimat)",
+                "Khabar (Predikat)",
+                "Maf'ul Bih (Objek / Penderita)",
+                "Na'at (Kata sifat)"
+              ],
+              k: encodeKey(3),
+              formula: "Kedudukan I'rab = Maf'ul Bih (Objek)",
+              steps: "Sesuai namanya (<i>lil maf'ul</i>), kata ganti yang menempel di akhir <i>fi'il</i> muta'addi seperti <span class='ar'>كَ، هُ، هَا، نِيْ، نَا</span> selamanya menempati kedudukan <i>i'rab</i> <strong>Maf'ul Bih</strong> (objek/sasaran tindakan), bukan pelaku (<i>fa'il</i>)."
+            },
+            {
+              topic: "Qawa'id — Letak Penyambungan Dhamir",
+              q: "Dimanakah letak penyambungan <em>dhamir muttashil lil maf'ul</em> pada sebuah kata kerja (<em>fi'il</em>)?",
+              options: [
+                "Di awal fi'il sebelum huruf mudhara'ah",
+                "Di tengah fi'il setelah huruf pertama",
+                "Di ujung akhir fi'il (baik fi'il madhi maupun mudhari')",
+                "Terpisah satu spasi setelah fi'il",
+                "Sebelum amil nawashib"
+              ],
+              k: encodeKey(2),
+              formula: "Struktur: Fi'il (Madhi / Mudhari') + [Dhamir Objek]",
+              steps: "<i>Dhamir muttashil lil maf'ul</i> selalu ditempelkan secara langsung di <strong>ujung akhir kata kerja</strong>, contohnya pada <i>fi'il madhi</i> (<span class='ar'>أَخْبَرَ + كَ = أَخْبَرَكَ</span>) maupun <i>fi'il mudhari'</i> (<span class='ar'>يُخْبِرُ + كَ = يُخْبِرُكَ</span>)."
+            },
+            {
+              topic: "Qawa'id — Identifikasi Dhamir Muttashil lil Maf'ul",
+              q: "Perhatikan kalimat-kalimat Arab berikut! Manakah kalimat yang di dalamnya memuat <em>dhamir muttashil lil maf'ul</em>?",
+              options: [
+                "أَنَا طَالِبٌ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+                "هُوَ يَذْهَبُ إِلَى الْجَامِعَةِ صَبَاحًا",
+                "أَحْمَدُ يَشْكُرُكَ عَلَى الْمُسَاعَدَةِ",
+                "نَحْنُ نَجْتَهِدُ فِي طَلَبِ الْعِلْمِ",
+                "هُمْ يَجْلِسُوْنَ فِي الْفَصْلِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Analisis Kalimat Bermuatan Dhamir Objek",
+              steps: "Pada kalimat <span class='ar'>أَحْمَدُ يَشْكُرُكَ عَلَى الْمُسَاعَدَةِ</span> (Ahmad berterima kasih kepada-MU atas bantuan), terdapat <i>fi'il mudhari'</i> <span class='ar'>يَشْكُرُ</span> yang di akhirnya ditempeli dhamir <span class='ar'>كَ</span> sebagai objek (kamu laki-laki). Sedangkan opsi lain hanya memakai <i>dhamir munfashil</i> (<span class='ar'>أَنَا، هُوَ، نَحْنُ، هُمْ</span>) sebagai mubtada'."
+            },
+            {
+              topic: "Qawa'id — Perbedaan Dhamir Munfashil & Muttashil",
+              q: "Perbedaan mendasar antara <em>Dhamir Munfashil</em> dan <em>Dhamir Muttashil</em> terletak pada ....",
+              options: [
+                "Dhamir munfashil hanya untuk laki-laki, sedangkan dhamir muttashil hanya untuk perempuan",
+                "Dhamir munfashil penulisannya terpisah dan bisa berdiri sendiri, sedangkan dhamir muttashil wajib bersambung dengan kata lain",
+                "Dhamir munfashil selalu menjadi objek, sedangkan dhamir muttashil selalu menjadi subjek",
+                "Dhamir munfashil hanya masuk pada fi'il madhi, sedangkan dhamir muttashil pada fi'il mudhari'",
+                "Dhamir munfashil memiliki nun wiqayah, sedangkan dhamir muttashil tidak memilikinya"
+              ],
+              k: encodeKey(1),
+              formula: "Munfashil (Terpisah) vs. Muttashil (Bersambung)",
+              steps: "<i>Munfashil</i> berarti terpisah (contoh: <span class='ar'>أَنَا، أَنْتَ، هُوَ</span>) sehingga ditulis terpisah dan bisa berdiri sendiri sebagai kata. Sebaliknya, <i>Muttashil</i> berarti bersambung (contoh: <span class='ar'>ـنِيْ، ـكَ، ـهُ</span>) sehingga harus menempel pada kata lain."
+            },
+            {
+              topic: "Qawa'id — Makna Dhamir Muttashil (Orang Pertama)",
+              q: "Perhatikan kata kerja berikut: <span class='ar'>أَخْبَرَنِيْ</span>. Kata ganti objek yang menempel di akhir kata tersebut bermakna ....",
+              options: [
+                "Dia (laki-laki)",
+                "Kamu (perempuan)",
+                "Mereka (laki-laki)",
+                "Saya",
+                "Kami / Kita"
+              ],
+              k: encodeKey(3),
+              formula: "Fi'il + Nun Wiqayah (ن) + Ya' Sukun (يْ) = Saya",
+              steps: "Akhiran <span class='ar'>ـنِيْ</span> terdiri dari <i>nun wiqayah</i> (<span class='ar'>ن</span>) untuk menjaga harakat akhir <i>fi'il</i> dan <i>ya' mutakallim</i> (<span class='ar'>يْ</span>) yang bermakna <strong>saya</strong>. Jadi <span class='ar'>أَخْبَرَنِيْ</span> berarti <i>\"Dia (lk) telah memberi tahu saya\"</i>."
+            },
+            {
+              topic: "Qawa'id — Makna Dhamir Muttashil (Orang Ketiga Jamak)",
+              q: "Bentuk <em>dhamir muttashil lil maf'ul</em> yang bermakna <strong>\"mereka (perempuan)\"</strong> jika disambungkan dengan kata <span class='ar'>يُخْبِرُ</span> adalah ....",
+              options: [
+                "يُخْبِرُهُمْ",
+                "يُخْبِرُهُنَّ",
+                "يُخْبِرُكُنَّ",
+                "يُخْبِرُهَا",
+                "يُخْبِرُهُمَا"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Padanan Dhamir: هُنَّ (Mereka Pr) &rarr; ـهُنَّ",
+              steps: "Rincian dhamir objek: <span class='ar'>ـهُمْ</span> = mereka (laki-laki), <span class='ar'>ـهُنَّ</span> = <strong>mereka (perempuan)</strong>, <span class='ar'>ـكُنَّ</span> = kalian (perempuan), <span class='ar'>ـهَا</span> = dia (perempuan), dan <span class='ar'>ـهُمَا</span> = mereka berdua."
+            },
+            {
+              topic: "Qawa'id — Makna Dhamir Muttashil (Orang Ketiga Tunggal)",
+              q: "Pada kalimat <span class='ar'>الطَّبِيْبُ عَالَجَهَا فِي الْمُسْتَشْفَى</span> (Dokter itu telah mengobatinya di rumah sakit), kata ganti <span class='ar'>ـهَا</span> pada kata <span class='ar'>عَالَجَهَا</span> bermakna ....",
+              options: [
+                "Dia (1 orang perempuan)",
+                "Dia (1 orang laki-laki)",
+                "Kamu (1 orang perempuan)",
+                "Kalian (banyak perempuan)",
+                "Mereka (2 orang)"
+              ],
+              k: encodeKey(0),
+              formula: "Padanan Dhamir: هِيَ (Dia Pr) &rarr; ـهَا",
+              steps: "Akhiran <span class='ar'>ـهَا</span> adalah bentuk <i>dhamir muttashil</i> dari <span class='ar'>هِيَ</span> yang menunjukkan objek orang ketiga tunggal perempuan, yakni <strong>dia (1 orang perempuan)</strong>."
+            },
+            {
+              topic: "Qawa'id — Analisis Fungsi Dhamir & Nun Wiqayah",
+              q: "Perhatikan kalimat berikut:<div class='ar-block'>الْمُعَلِّمُ <u>يَسْأَلُنِيْ</u> عَنِ الدَّرْسِ</div>Analisis fungsi kata dan <em>dhamir</em> pada kata yang digarisbawahi adalah ....",
+              options: [
+                "يَسْأَلُ adalah fi'il madhi, dan نِيْ berkedudukan sebagai fa'il (pelaku)",
+                "يَسْأَلُ adalah fi'il mudhari', huruf ن adalah nun wiqayah, dan يْ adalah dhamir muttashil sebagai maf'ul bih (objek: saya)",
+                "يَسْأَلُ adalah isim, dan نِيْ adalah tanda i'rab nashab",
+                "يَسْأَلُ adalah fi'il amar, dan يْ bermakna kamu perempuan",
+                "يَسْأَلُ adalah fi'il mudhari', dan نِيْ adalah dhamir objek bermakna kami/kita"
+              ],
+              k: encodeKey(1),
+              formula: "يَسْأَلُ (Fi'il Mudhari') + ن (Nun Wiqayah) + يْ (Maf'ul Bih)",
+              steps: "Kata <span class='ar'>يَسْأَلُ</span> adalah <i>fi'il mudhari'</i> (sedang bertanya). Sebelum disambung dengan <i>ya' mutakallim</i> (<span class='ar'>يْ</span>) yang bermakna \"saya\" sebagai objek (<i>maf'ul bih</i>), wajib disisipkan huruf <strong>Nun Wiqayah (<span class='ar'>ن</span>)</strong> agar harakat dhammah asli pada huruf lam (<span class='ar'>لُ</span>) tetap terjaga."
+            }
+          ]
+        },
+
+        // KELOMPOK 5: Kaidah Nashab Fi'il Mudhari' — Konsep & Amil Nawashib (Kisi-kisi No. 18-27, 35-38)
+        {
+          groupId: "nashab-konsep-amil",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Qawa'id — Pengertian Nashab Fi'il Mudhari'",
+              q: "Dalam kaidah nahwu, pengertian <em>Nashab</em> pada <em>fi'il mudhari'</em> adalah ....",
+              options: [
+                "Keadaan tetapnya harakat akhir kata kerja dalam kondisi apa pun (mabni)",
+                "Perubahan keadaan akhir fi'il mudhari' (menjadi fathah atau terhapusnya huruf nun) karena didahului oleh amil nawashib",
+                "Perubahan harakat akhir kata benda menjadi kasrah karena didahului huruf jar",
+                "Penghapusan huruf illat pada kata kerja perintah (fi'il amar)",
+                "Keadaan asal fi'il mudhari' yang berharakat dhammah sebelum kemasukan partikel"
+              ],
+              k: encodeKey(1),
+              formula: "Fi'il Mudhari' (Mu'rab) + Amil Nawashib &rarr; Manshub",
+              steps: "<i>Fi'il mudhari'</i> bersifat <i>mu'rab</i> (harakat akhirnya dapat berubah). Apabila didahului oleh huruf pengubah <i>nashab</i> (<i>amil nawashib</i>), maka keadaannya berubah menjadi <strong>manshub</strong> dengan tanda fathah atau penghapusan huruf nun."
+            },
+            {
+              topic: "Qawa'id — Sebutan Partikel Penyebab Manshub",
+              q: "Partikel atau huruf yang menyebabkan <em>fi'il mudhari'</em> setelahnya berubah status menjadi <em>manshub</em> disebut ....",
+              options: [
+                "Amil Jawazim (عَوَامِلُ الْجَوَازِمِ)",
+                "Huruf Jar (حُرُوْفُ الْجَرِّ)",
+                "Amil Nawashib (عَوَامِلُ النَّوَاصِبِ)",
+                "Huruf Athaf (حُرُوْفُ الْعَطْفِ)",
+                "Asma'ul Khamsah (الْأَسْمَاءُ الْخَمْسَةُ)"
+              ],
+              k: encodeKey(2),
+              formula: "Amil Nawashib / Adawatun Nashbi (أَدَوَاتُ النَّصْبِ)",
+              steps: "Huruf-huruf seperti <span class='ar'>أَنْ، لَنْ، إِذَنْ، كَيْ، لَامُ كَيْ، حَتَّى، فَاءُ السَّبَبِيَّةِ</span> disebut <strong>Amil Nawashib</strong> atau <i>Huruf Nashab</i> karena berfungsi menashabkan <i>fi'il mudhari'</i>."
+            },
+            {
+              topic: "Qawa'id — Tanda Asli I'rab Nashab",
+              q: "Tanda asli <em>i'rab nashab</em> pada <em>fi'il mudhari'</em> yang berbentuk tunggal (<em>mufrad shahih al-akhir</em>, seperti <span class='ar'>أَنْ أَدْرُسَ</span>) adalah harakat ....",
+              options: [
+                "Dhammah ( ُ )",
+                "Kasrah ( ِ )",
+                "Sukun ( ْ )",
+                "Fathah ( َ )",
+                "Tanwin ( ً )"
+              ],
+              k: encodeKey(3),
+              formula: "Tanda Utama Nashab Fi'il Mufrad = Fathah ( َ )",
+              steps: "Pada <i>fi'il mudhari' mufrad</i> (tunggal) yang huruf akhirnya bukan huruf illat, tanda <i>nashab</i> aslinya adalah perubahan harakat akhir dari dhammah menjadi <strong>fathah ( َ )</strong>, misalnya dari <span class='ar'>أَدْرُسُ</span> menjadi <span class='ar'>أَنْ أَدْرُسَ</span>."
+            },
+            {
+              topic: "Qawa'id — Tanda Nashab Af'alul Khamsah",
+              q: "Apabila sebuah <em>fi'il mudhari'</em> berakhiran huruf <em>wawu</em> dan <em>nun</em> (seperti <span class='ar'>يَفْعَلُوْنَ</span> atau <span class='ar'>تَفْعَلُوْنَ</span>) didahului oleh huruf <em>nashab</em>, maka tanda <em>nashab</em>-nya adalah ....",
+              options: [
+                "Mengubah harakat nun menjadi fathah",
+                "Menghapus huruf nun (hadzfun nun / حَذْفُ النُّوْنِ)",
+                "Mengubah huruf wawu menjadi ya'",
+                "Memberi harakat sukun pada huruf nun",
+                "Menghapus huruf wawu dan mempertahankan nun"
+              ],
+              k: encodeKey(1),
+              formula: "Tanda Nashab Akhiran ان / ون / ين = Hadzfun Nun (حَذْفُ النُّوْنِ)",
+              steps: "Untuk <i>fi'il mudhari'</i> yang berakhiran <span class='ar'>ان، ون، ين</span> (<i>af'alul khamsah</i>), tanda <i>nashab</i>-nya bukan fathah, melainkan <strong>menghapus huruf nun (<span class='ar'>حَذْفُ النُّوْنِ</span>)</strong>. Contoh: <span class='ar'>يَفْعَلُوْنَ</span> menjadi <span class='ar'>لَنْ يَفْعَلُوْا</span>."
+            },
+            {
+              topic: "Qawa'id — Identifikasi Kelompok Amil Nawashib",
+              q: "Perhatikan kelompok partikel berikut! Manakah kelompok yang <strong>SEMUANYA</strong> merupakan pengubah <em>nashab</em> (<em>amil nawashib</em>)?",
+              options: [
+                "فِيْ – إِلَى – عَلَى – مِنْ",
+                "لَمْ – لَمَّا – لَا النَّاهِيَة – لَامُ الْأَمْرِ",
+                "أَنْ – لَنْ – إِذَنْ – كَيْ – حَتَّى",
+                "إِنَّ – أَنَّ – كَأَنَّ – لَكِنَّ",
+                "كَانَ – أَصْبَحَ – أَمْسَى – ظَلَّ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Daftar Amil Nawashib: أَنْ، لَنْ، إِذَنْ، كَيْ، لِـ، حَتَّى، فَـ",
+              steps: "Opsi <span class='ar'>أَنْ – لَنْ – إِذَنْ – كَيْ – حَتَّى</span> semuanya adalah huruf-huruf <i>nashab</i> (<i>amil nawashib</i>). Sementara opsi A adalah <i>huruf jar</i>, opsi B adalah <i>amil jawazim</i>, opsi D adalah <i>inna wa akhwatuha</i>, dan opsi E adalah <i>kana wa akhwatuha</i>."
+            },
+            {
+              topic: "Qawa'id — Fungsi Amil Nawashib dalam Kalimat",
+              q: "Fungsi utama partikel <em>amil nawashib</em> dalam sebuah kalimat bahasa Arab adalah ....",
+              options: [
+                "Mengubah fi'il madhi menjadi fi'il mudhari'",
+                "Menjadikan fi'il mudhari' setelahnya berstatus manshub dan memberikan makna penghubung, tujuan, atau penegasian masa depan",
+                "Mengubah kata kerja menjadi kata benda (mashdar) yang berharakat kasrah",
+                "Menunjukkan perintah larangan kepada orang kedua",
+                "Menggantikan posisi subjek yang tersembunyi di dalam kalimat"
+              ],
+              k: encodeKey(1),
+              formula: "Fungsi Gramatikal & Semantik Amil Nawashib",
+              steps: "Secara gramatikal, <i>amil nawashib</i> berfungsi menashabkan <i>fi'il mudhari'</i> setelahnya. Secara makna, partikel-partikel ini menghubungkan dua kata kerja (<span class='ar'>أَنْ</span>), menegasikan masa depan (<span class='ar'>لَنْ</span>), atau menyatakan tujuan/batas waktu (<span class='ar'>كَيْ، لِـ، حَتَّى</span>)."
+            },
+            {
+              topic: "Qawa'id — Arti Partikel Nawashib (لَنْ)",
+              q: "Arti dari partikel <em>nashab</em> <span class='ar'>لَنْ</span> adalah ....",
+              options: [
+                "Bahwa / Untuk",
+                "Supaya / Agar",
+                "Hingga / Sampai",
+                "Tidak akan",
+                "Kalau begitu"
+              ],
+              k: encodeKey(3),
+              formula: "لَنْ = Tidak Akan (Penegasian Masa Depan)",
+              steps: "Partikel <span class='ar'>لَنْ</span> bermakna <strong>tidak akan</strong> dan berfungsi menegasikan (meniadakan) suatu peristiwa di masa mendatang, contohnya <span class='ar'>لَنْ يَنْجَحَ الْكَسْلَانُ</span> (Orang pemalas tidak akan sukses)."
+            },
+            {
+              topic: "Qawa'id — Arti Dua Partikel Nawashib (كَيْ dan حَتَّى)",
+              q: "Arti dari dua partikel <em>nawashib</em> <span class='ar'>كَيْ</span> dan <span class='ar'>حَتَّى</span> secara berurutan adalah ....",
+              options: [
+                "Bahwa dan Tidak akan",
+                "Supaya/Agar dan Hingga/Sampai",
+                "Kalau begitu dan Karena",
+                "Tidak akan dan Supaya",
+                "Hingga/Sampai dan Bahwa"
+              ],
+              k: encodeKey(1),
+              formula: "كَيْ = Supaya/Agar | حَتَّى = Hingga/Sampai",
+              steps: "Secara berurutan, <span class='ar'>كَيْ</span> berarti <strong>supaya/agar</strong> (menjelaskan tujuan), sedangkan <span class='ar'>حَتَّى</span> berarti <strong>hingga/sampai</strong> (menyatakan batas waktu atau tujuan)."
+            },
+            {
+              topic: "Qawa'id — Arti Partikel Nawashib (إِذَنْ)",
+              q: "Arti dari partikel <em>nashab</em> <span class='ar'>إِذَنْ</span> adalah ....",
+              options: [
+                "Kalau begitu",
+                "Tidak akan",
+                "Supaya",
+                "Hingga",
+                "Bahwa"
+              ],
+              k: encodeKey(0),
+              formula: "إِذَنْ = Kalau Begitu (Konsekuensi / Jawaban)",
+              steps: "Partikel <span class='ar'>إِذَنْ</span> memiliki arti <strong>kalau begitu</strong> dan digunakan untuk menyatakan konsekuensi atau jawaban dari pernyataan sebelumnya."
+            },
+            {
+              topic: "Qawa'id — Status I'rab Fi'il Mudhari'",
+              q: "Perhatikan potongan kalimat berikut: <span class='ar'>أُرِيْدُ أَنْ أَدْرُسَ</span>. Status <em>i'rab</em> kata <span class='ar'>أَدْرُسَ</span> setelah didahului oleh partikel <span class='ar'>أَنْ</span> adalah ....",
+              options: [
+                "Marfu' dengan tanda dhammah",
+                "Majzum dengan tanda sukun",
+                "Manshub dengan tanda fathah",
+                "Mabni di atas fathah",
+                "Majrur dengan tanda kasrah"
+              ],
+              k: encodeKey(2),
+              formula: "أَنْ (Amil Nashab) + أَدْرُسَ (Fi'il Mudhari' Manshub)",
+              steps: "Kata kerja <span class='ar'>أَدْرُسَ</span> asalnya berharakat dhammah (<span class='ar'>أَدْرُسُ</span> / <i>marfu'</i>). Karena didahului huruf <i>nashab</i> <span class='ar'>أَنْ</span>, maka statusnya berubah menjadi <strong>manshub dengan tanda fathah</strong>."
+            },
+            {
+              topic: "Qawa'id — Pengecualian Partikel Nashab",
+              q: "Perhatikan partikel-partikel berikut! Manakah yang <strong>BUKAN</strong> merupakan huruf pengubah <em>nashab</em> pada <em>fi'il mudhari'</em>?",
+              options: [
+                "أَنْ",
+                "لَنْ",
+                "لَمْ",
+                "كَيْ",
+                "حَتَّى"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Membedakan Amil Nashab dan Amil Jazm (لَمْ)",
+              steps: "Partikel <span class='ar'>لَمْ</span> (tidak/belum) adalah <strong>amil jazm</strong> yang membuat <i>fi'il mudhari'</i> menjadi <i>majzum</i> (berharakat sukun, contoh: <span class='ar'>لَمْ يَكْتُبْ</span>), bukan huruf <i>nashab</i>."
+            },
+            {
+              topic: "Qawa'id — Arti Partikel Nawashib (أَنْ)",
+              q: "Arti dari partikel <em>nashab</em> <span class='ar'>أَنْ</span> yang berfungsi menghubungkan dua kata kerja adalah ....",
+              options: [
+                "Bahwa / Untuk",
+                "Tidak akan",
+                "Supaya",
+                "Hingga",
+                "Kalau begitu"
+              ],
+              k: encodeKey(0),
+              formula: "أَنْ = Bahwa / Untuk (Mashdariyah)",
+              steps: "Partikel <span class='ar'>أَنْ</span> bermakna <strong>bahwa</strong> atau <strong>untuk</strong> yang berfungsi menghubungkan dua kata kerja dalam satu kalimat, seperti <span class='ar'>أُرِيْدُ أَنْ أَدْرُسَ</span> (Saya ingin belajar)."
+            },
+            {
+              topic: "Qawa'id — Arti Partikel Nawashib (لَامُ كَيْ)",
+              q: "Arti dari partikel <em>nashab</em> <span class='ar'>لَامُ كَيْ (لِـ)</span> dalam kalimat bahasa Arab adalah ....",
+              options: [
+                "Tidak akan",
+                "Kalau begitu",
+                "Supaya / Agar",
+                "Hingga / Sampai",
+                "Tentu / Karena"
+              ],
+              k: encodeKey(2),
+              formula: "لَامُ كَيْ (لِـ) = Supaya / Agar",
+              steps: "Huruf lam berharakat kasrah (<span class='ar'>لِـ</span>) yang masuk pada <i>fi'il mudhari'</i> dan bermakna tujuan disebut <i>Lam Kay</i> (<span class='ar'>لَامُ كَيْ</span>), artinya <strong>supaya</strong> atau <strong>agar</strong>."
+            },
+            {
+              topic: "Qawa'id — Arti Partikel Nawashib (فَاءُ السَّبَبِيَّةِ)",
+              q: "Arti dari partikel <span class='ar'>فَـ (فَاءُ السَّبَبِيَّةِ)</span> dalam kaidah <em>nashab fi'il mudhari'</em> adalah ....",
+              options: [
+                "Tidak akan",
+                "Hingga",
+                "Kalau begitu",
+                "Tentu / Karena (menunjukkan sebab-akibat)",
+                "Bahwa"
+              ],
+              k: encodeKey(3),
+              formula: "فَاءُ السَّبَبِيَّةِ (فَـ) = Tentu / Karena (Sebab-Akibat)",
+              steps: "<i>Fa'us Sababiyyah</i> (<span class='ar'>فَاءُ السَّبَبِيَّةِ</span>) bermakna <strong>tentu / karena</strong> (sehingga) yang berfungsi menyatakan hubungan sebab-akibat antara klausa sebelumnya dan sesudahnya."
+            }
+          ]
+        },
+
+        // KELOMPOK 6: Kosakata Fakultas & Teks Kedutaan Besar (Kisi-kisi No. 28-34)
+        {
+          groupId: "mufradat-fakultas-kedutaan",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Mufradat — Nama Fakultas",
+              q: "Arti dari nama fakultas <span class='ar'>كُلِّيَّةُ الطِّبِّ</span> dalam bahasa Indonesia adalah ....",
+              options: [
+                "Fakultas Tarbiyah / Pendidikan",
+                "Fakultas Syariah / Hukum",
+                "Fakultas Kedokteran",
+                "Fakultas Ushuluddin",
+                "Fakultas Adab dan Humaniora"
+              ],
+              k: encodeKey(2),
+              formula: "Kosakata Fakultas di Universitas",
+              steps: "Kata <span class='ar'>كُلِّيَّةٌ</span> artinya fakultas, sedangkan <span class='ar'>الطِّبُّ</span> artinya kedokteran/ilmu medis. Jadi <span class='ar'>كُلِّيَّةُ الطِّبِّ</span> adalah <strong>Fakultas Kedokteran</strong>."
+            },
+            {
+              topic: "Mufradat — Nama Fakultas",
+              q: "Padanan bahasa Arab yang tepat untuk <strong>\"Fakultas Tarbiyah / Pendidikan\"</strong> adalah ....",
+              options: [
+                "كُلِّيَّةُ التَّرْبِيَةِ",
+                "كُلِّيَّةُ التِّجَارَةِ",
+                "كُلِّيَّةُ الزِّرَاعَةِ",
+                "كُلِّيَّةُ الْهَنْدَسَةِ",
+                "كُلِّيَّةُ الصَّيْدَلَةِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(0),
+              formula: "Padanan Nama Fakultas dalam Bahasa Arab",
+              steps: "Arti masing-masing opsi: <span class='ar'>كُلِّيَّةُ التَّرْبِيَةِ</span> (Fakultas Pendidikan/Tarbiyah), <span class='ar'>كُلِّيَّةُ التِّجَارَةِ</span> (Fakultas Ekonomi/Perdagangan), <span class='ar'>كُلِّيَّةُ الزِّرَاعَةِ</span> (Fakultas Pertanian), <span class='ar'>كُلِّيَّةُ الْهَنْدَسَةِ</span> (Fakultas Teknik), dan <span class='ar'>كُلِّيَّةُ الصَّيْدَلَةِ</span> (Fakultas Farmasi)."
+            },
+            {
+              topic: "Mufradat — Nama Fakultas",
+              q: "Padanan bahasa Arab yang tepat untuk <strong>\"Fakultas Ushuluddin\"</strong> adalah ....",
+              options: [
+                "كُلِّيَّةُ الدِّرَاسَاتِ الْإِسْلَامِيَّةِ",
+                "كُلِّيَّةُ أُصُوْلِ الدِّيْنِ",
+                "كُلِّيَّةُ اللُّغَةِ الْعَرَبِيَّةِ",
+                "كُلِّيَّةُ الشَّرِيْعَةِ",
+                "كُلِّيَّةُ الْعُلُوْمِ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Padanan Nama Fakultas Keagamaan",
+              steps: "Padanan untuk Fakultas Ushuluddin adalah <span class='ar'>كُلِّيَّةُ أُصُوْلِ الدِّيْنِ</span>. Sedangkan <span class='ar'>كُلِّيَّةُ الدِّرَاسَاتِ الْإِسْلَامِيَّةِ</span> (Fakultas Dirasat Islamiyah), <span class='ar'>كُلِّيَّةُ اللُّغَةِ الْعَرَبِيَّةِ</span> (Fakultas Bahasa Arab), dan <span class='ar'>كُلِّيَّةُ الشَّرِيْعَةِ</span> (Fakultas Syariah)."
+            },
+            {
+              topic: "Mufradat — Kamus Mini (Al-'Amalu fis Sifarah)",
+              q: "Arti dari kata kerja Arab <span class='ar'>يُقَدِّمُ</span> (seperti pada <em>Kamus Mini) adalah ....",
+              options: [
+                "Mengajukan / Mempersembahkan",
+                "Berunding / Negosiasi",
+                "Melaksanakan",
+                "Mengobati",
+                "Bepergian"
+              ],
+              k: encodeKey(0),
+              formula: "Mufradat Kamus Mini",
+              steps: "Berdasarkan daftar kosakata <i>Kamus Mini</i>, kata <span class='ar'>يُقَدِّمُ</span> memiliki arti <strong>mengajukan</strong>."
+            },
+            {
+              topic: "Mufradat — Kamus Mini (Al-'Amalu fis Sifarah)",
+              q: "Arti dari kosakata Arab <span class='ar'>مُفَاوَضَاتٌ</span> adalah ....",
+              options: [
+                "Perlindungan",
+                "Kecelakaan",
+                "Utusan",
+                "Perundingan / Negosiasi",
+                "Imigrasi"
+              ],
+              k: encodeKey(3),
+              formula: "Mufradat Hubungan Diplomatik",
+              steps: "Dalam teks <i>Al-'Amalu fis Sifārah</i> dan <i>Kamus Mini</i>, kata <span class='ar'>مُفَاوَضَاتٌ</span> berarti <strong>berunding / negosiasi</strong>."
+            },
+            {
+              topic: "Mufradat — Ungkapan Organisasi Internasional",
+              q: "Arti dari ungkapan Arab <span class='ar'>رَابِطَةُ أُمَمِ الْجُنُوْبِ الشَّرْقِيِّ مِنْ آسِيَا</span> adalah ....",
+              options: [
+                "Perserikatan Bangsa-Bangsa (PBB)",
+                "Forum Global",
+                "Perhimpunan Bangsa-Bangsa Asia Tenggara (ASEAN)",
+                "Hak Asasi Manusia",
+                "Masalah Kemanusiaan"
+              ],
+              k: encodeKey(2),
+              formula: "Istilah Lembaga Internasional dalam Bahasa Arab",
+              steps: "Kata <span class='ar'>رَابِطَةُ أُمَمِ</span> berarti perhimpunan bangsa-bangsa, dan <span class='ar'>الْجُنُوْبِ الشَّرْقِيِّ مِنْ آسِيَا</span> berarti Asia Tenggara. Jadi ungkapan tersebut adalah padanan resmi untuk <strong>ASEAN</strong> (sedangkan PBB adalah <span class='ar'>الْأُمَمُ الْمُتَّحِدَةُ</span>)."
+            },
+            {
+              topic: "Mufradat — Kosakata Sifat",
+              q: "terdapat ungkapan <span class='ar'>خِبْرَةٌ مُثِيْرَةٌ</span>. Kata sifat <span class='ar'>مُثِيْرَةٌ</span> pada ungkapan tersebut memiliki arti ....",
+              options: [
+                "Membosankan",
+                "Menarik / Mengesankan",
+                "Sulit / Berat",
+                "Penting",
+                "Jauh"
+              ],
+              k: encodeKey(1),
+              formula: "Na'at / Kata Sifat pada Ungkapan خِبْرَةٌ مُثِيْرَةٌ",
+              steps: "Kata <span class='ar'>خِبْرَةٌ</span> berarti pengalaman, dan kata sifat <span class='ar'>مُثِيْرَةٌ</span> berarti <strong>menarik</strong>. Sehingga <span class='ar'>خِبْرَةٌ مُثِيْرَةٌ</span> bermakna <i>pengalaman menarik</i>."
+            }
+          ]
+        },
+
+        // KELOMPOK 7: Aplikasi Nashab Fi'il Mudhari' dalam Kalimat (Kisi-kisi No. 39-45)
+        {
+          groupId: "nashab-aplikasi-kalimat",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Kitabah — Melengkapi Kalimat (Fi'il Manshub)",
+              q: "Lengkapilah kalimat rumpang berikut dengan <em>fi'il mudhari' manshub</em> yang tepat!<div class='ar-block'>هُمَا يُنَاقِشَانِ حَتَّى .... الدَّرْسَ.</div>",
+              options: [
+                "يَفْهَمُ",
+                "تَفْهَمَا",
+                "يَفْهَمُوْا",
+                "يَفْهَمَا",
+                "تَفْهَمِيْ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(3),
+              formula: "Dhamir هُمَا + حَتَّى &rarr; يَفْهَمَا (Hadzfun Nun)",
+              steps: "Subjek kalimat adalah <span class='ar'>هُمَا</span> (mereka berdua laki-laki), sehingga bentuk <i>fi'il mudhari' marfu'</i>-nya adalah <span class='ar'>يَفْهَمَانِ</span>. Karena didahului huruf <i>nashab</i> <span class='ar'>حَتَّى</span>, huruf nun dihapus menjadi <span class='ar'>يَفْهَمَا</span>."
+            },
+            {
+              topic: "Kitabah — Melengkapi Kalimat (Fi'il Manshub)",
+              q: "Lengkapilah kalimat rumpang berikut dengan <em>fi'il mudhari' manshub</em> yang sesuai!<div class='ar-block'>عَلَّمَ الْمُحَاضِرُ طُلَّابَهُ ....</div>",
+              options: [
+                "حَتَّى يَفْهَمُوْا",
+                "حَتَّى يَفْهَمُوْنَ",
+                "حَتَّى يَفْهَمُ",
+                "حَتَّى تَفْهَمِيْ",
+                "حَتَّى أَفْهَمَ"
+              ],
+              rtlOptions: true,
+              k: encodeKey(0),
+              formula: "Objek Jamak (طُلَّابَهُ = هُمْ) + حَتَّى &rarr; حَتَّى يَفْهَمُوْا",
+              steps: "Kata <span class='ar'>طُلَّابَهُ</span> (para mahasiswanya) merujuk pada subjek jamak laki-laki (<span class='ar'>هُمْ</span>). Bentuk asalnya adalah <span class='ar'>يَفْهَمُوْنَ</span>, dan setelah kemasukan <span class='ar'>حَتَّى</span> huruf nun wajib dibuang menjadi <span class='ar'>حَتَّى يَفْهَمُوْا</span>."
+            },
+            {
+              topic: "Kitabah — Melengkapi Kalimat (Fi'il Manshub)",
+              q: "Lengkapilah kalimat rumpang berikut dengan <em>fi'il mudhari' manshub</em> yang sesuai!<div class='ar-block'>أَتَعَلَّمُ بِالْجِدِّ .... الْوَطَنَ.</div>",
+              options: [
+                "كَيْ يَخْدُمَ",
+                "كَيْ أَخْدُمَ",
+                "كَيْ نَخْدُمُ",
+                "كَيْ تَخْدُمِيْ",
+                "كَيْ يَخْدُمُوْا"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Subjek أَنَا (أَتَعَلَّمُ) + كَيْ &rarr; كَيْ أَخْدُمَ (Fathah)",
+              steps: "Kata kerja <span class='ar'>أَتَعَلَّمُ</span> menunjukkan pelaku orang pertama tunggal (<span class='ar'>أَنَا</span> = saya). Maka kata kerja berikutnya harus selaras memakai awalan hamzah (<span class='ar'>أَخْدُمَ</span>) dan berharakat akhir fathah karena didahului <span class='ar'>كَيْ</span>: <span class='ar'>كَيْ أَخْدُمَ</span> (agar saya mengabdi kepada tanah air)."
+            },
+            {
+              topic: "Kitabah — Melengkapi Kalimat (Fi'il Manshub)",
+              q: "Lengkapilah kalimat rumpang berikut dengan <em>fi'il mudhari' manshub</em> yang sesuai!<div class='ar-block'>تُرِيْدِيْنَ .... الْمِنْحَةَ الدِّرَاسِيَّةَ.</div>",
+              options: [
+                "أَنْ تَحْصُلِيْنَ",
+                "أَنْ يَحْصُلَ",
+                "أَنْ تَحْصُلِيْ",
+                "أَنْ أَحْصُلَ",
+                "أَنْ تَحْصُلُوْا"
+              ],
+              rtlOptions: true,
+              k: encodeKey(2),
+              formula: "Dhamir أَنْتِ (تُرِيْدِيْنَ) + أَنْ &rarr; أَنْ تَحْصُلِيْ (Hadzfun Nun)",
+              steps: "Kata kerja <span class='ar'>تُرِيْدِيْنَ</span> menggunakan dhamir <span class='ar'>أَنْتِ</span> (kamu perempuan tunggal). Bentuk <i>fi'il mudhari'</i> untuk <span class='ar'>أَنْتِ</span> asalnya <span class='ar'>تَحْصُلِيْنَ</span>. Karena didahului huruf <i>nashab</i> <span class='ar'>أَنْ</span>, huruf nun dihapus menjadi <span class='ar'>أَنْ تَحْصُلِيْ</span>."
+            },
+            {
+              topic: "Qawa'id — Analisis Penghapusan Nun",
+              q: "Perhatikan kalimat berikut:<div class='ar-block'>الطُّلَّابُ لَنْ <u>يَنْجَحُوْا</u> حَتَّى يَجْتَهِدُوْا.</div>Alasan dihapusnya huruf <em>nun</em> (yang asalnya <span class='ar'>يَنْجَحُوْنَ</span>) pada kata yang digarisbawahi adalah ....",
+              options: [
+                "Karena kata tersebut merupakan fi'il madhi untuk jamak laki-laki",
+                "Karena kata tersebut adalah fi'il mudhari' af'alul khamsah yang didahului oleh amil nawashib (لَنْ)",
+                "Karena kata tersebut berada di akhir kalimat sehingga harus disukunkan",
+                "Karena kata tersebut merupakan fi'il amar (kata kerja perintah)",
+                "Karena kata tersebut didahului oleh huruf jar"
+              ],
+              k: encodeKey(1),
+              formula: "لَنْ (Amil Nashab) + يَنْجَحُوْنَ &rarr; يَنْجَحُوْا (حَذْفُ النُّوْنِ)",
+              steps: "Kata <span class='ar'>يَنْجَحُوْنَ</span> termasuk <i>af'alul khamsah</i> (<i>fi'il mudhari'</i> berakhiran wawu dan nun). Ketika didahului oleh salah satu <i>amil nawashib</i> yaitu <span class='ar'>لَنْ</span>, maka tanda <i>nashab</i>-nya adalah membuang huruf nun sehingga menjadi <span class='ar'>يَنْجَحُوْا</span>."
+            },
+            {
+              topic: "Kitabah — Melengkapi Kalimat (Amil Nawashib)",
+              q: "Lengkapilah kalimat rumpang berikut dengan <em>amil nawashib</em> yang paling tepat!<div class='ar-block'>أُحِبُّ .... أُسَافِرَ إِلَى مِصْرَ.</div>",
+              options: [
+                "أَنْ",
+                "لَنْ",
+                "إِذَنْ",
+                "كَيْ",
+                "حَتَّى"
+              ],
+              rtlOptions: true,
+              k: encodeKey(0),
+              formula: "Penghubung Dua Kata Kerja (أُحِبُّ + أَنْ + Fi'il Mudhari')",
+              steps: "Kalimat tersebut bermakna <i>\"Saya suka/ingin bepergian ke Mesir\"</i>. Untuk menghubungkan dua kata kerja (<span class='ar'>أُحِبُّ</span> dan <span class='ar'>أُسَافِرَ</span>), digunakan partikel <span class='ar'>أَنْ</span> (bahwa/untuk)."
+            },
+            {
+              topic: "Kitabah — Melengkapi Kalimat (Amil Nawashib)",
+              q: "Lengkapilah kalimat rumpang berikut dengan <em>amil nawashib</em> yang paling tepat!<div class='ar-block'>الْكَسْلَانُ .... يَنْجَحَ فِي الْاِمْتِحَانِ.</div>",
+              options: [
+                "أَنْ",
+                "لَنْ",
+                "إِذَنْ",
+                "كَيْ",
+                "حَتَّى"
+              ],
+              rtlOptions: true,
+              k: encodeKey(1),
+              formula: "Penegasian Masa Depan (لَنْ = Tidak Akan)",
+              steps: "Konteks kalimat bermakna <i>\"Orang yang pemalas <strong>tidak akan</strong> sukses dalam ujian\"</i>. Partikel <i>nashab</i> yang bermakna \"tidak akan\" adalah <span class='ar'>لَنْ</span>."
+            }
+          ]
+        }
+      ];
+
+      // Fisher-Yates Shuffle dasar
+      function shuffleArray(list) {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = temp;
+        }
+        return arr;
+      }
+
+      // Acak urutan berdasarkan pengelompokan bobot/hubungan soal + acak pilihan PG (A-E)
+      function prepareQuizData(groups) {
+        // 1. Acak urutan kelompok (cluster) agar setiap kelompok soal teks/dialog tetap berada dalam 1 rentang nomor berurutan
+        const shuffledGroups = shuffleArray(groups);
+
+        // 2. Gabungkan tiap kelompok; jika shuffleWithin = true, acak juga urutan soal di dalam kelompok tersebut
+        const flattenedQuestions = [];
+        shuffledGroups.forEach(function (grp) {
+          const groupItems = grp.shuffleWithin ? shuffleArray(grp.items) : grp.items.slice();
+          groupItems.forEach(function (item) {
+            flattenedQuestions.push(item);
+          });
+        });
+
+        // 3. Acak susunan opsi PG (A-E) pada setiap soal dan perbarui kunci terenkripsi
+        return flattenedQuestions.map(function (item) {
+          const origCorrectIdx = decodeKey(item.k);
+          const pairedOptions = item.options.map(function (optText, idx) {
+            return {
+              text: optText,
+              isCorrect: idx === origCorrectIdx
+            };
+          });
+          const shuffledOptions = shuffleArray(pairedOptions);
+          const newCorrectIdx = shuffledOptions.findIndex(function (opt) {
+            return opt.isCorrect;
+          });
+
+          return {
+            topic: item.topic,
+            passageKey: item.passageKey || null,
+            imageSrc: item.imageSrc || null,
+            imageHint: item.imageHint || "",
+            rtlOptions: Boolean(item.rtlOptions),
+            q: item.q,
+            options: shuffledOptions.map(function (opt) { return opt.text; }),
+            k: encodeKey(newCorrectIdx),
+            formula: item.formula,
+            steps: item.steps
+          };
+        });
+      }
+
+      let questions = prepareQuizData(questionGroups);
+      const letters = ["A", "B", "C", "D", "E"];
+      let currentIndex = 0;
+      let userAnswers = new Array(questions.length).fill(null);
+      let revealedQuestions = new Array(questions.length).fill(false);
+      let isSubmitted = false;
+      let studyMode = false;
+
+      const elWelcomePopup = document.getElementById("welcomePopup");
+      const elBtnClosePopup = document.getElementById("btnClosePopup");
+      const elBtnStartQuiz = document.getElementById("btnStartQuiz");
+      const elBtnOpenDonate = document.getElementById("btnOpenDonate");
+
+      const elResultScreen = document.getElementById("resultScreen");
+      const elQuizMainGrid = document.getElementById("quizMainGrid");
+      const elMobileToolbar = document.getElementById("mobileToolbar");
+
+      const elQuestionBadge = document.getElementById("questionBadge");
+      const elQuestionTopic = document.getElementById("questionTopic");
+      const elPassageBox = document.getElementById("passageBox");
+      const elPassageTitle = document.getElementById("passageTitle");
+      const elPassageBody = document.getElementById("passageBody");
+
+      const elQuestionImageBox = document.getElementById("questionImageBox");
+      const elQuestionImageEl = document.getElementById("questionImageEl");
+      const elQuestionImageFallback = document.getElementById("questionImageFallback");
+      const elQuestionImageHint = document.getElementById("questionImageHint");
+
+      const elQuestionText = document.getElementById("questionText");
+      const elOptionsList = document.getElementById("optionsList");
+      const elFinishPrompt = document.getElementById("finishPrompt");
+      const elFinishPromptText = document.getElementById("finishPromptText");
+      const elBtnPromptSeeScore = document.getElementById("btnPromptSeeScore");
+
+      const elExplanationBox = document.getElementById("explanationBox");
+      const elFormulaText = document.getElementById("formulaText");
+      const elExplanationSteps = document.getElementById("explanationSteps");
+      const elNavGrid = document.getElementById("navGrid");
+
+      const elProgressFill = document.getElementById("progressFill");
+      const elAnsweredLabel = document.getElementById("answeredLabel");
+      const elPercentLabel = document.getElementById("percentLabel");
+      const elMobileProgressFill = document.getElementById("mobileProgressFill");
+      const elMobileAnsweredLabel = document.getElementById("mobileAnsweredLabel");
+      const elMobilePercentLabel = document.getElementById("mobilePercentLabel");
+
+      const elBtnPrev = document.getElementById("btnPrev");
+      const elBtnNext = document.getElementById("btnNext");
+      const elBtnNextLabel = document.getElementById("btnNextLabel");
+      const elBtnCheckSingle = document.getElementById("btnCheckSingle");
+      const elBtnToggleStudy = document.getElementById("btnToggleStudy");
+      const elStudyBtnLabel = document.getElementById("studyBtnLabel");
+      const elBtnHeaderGrade = document.getElementById("btnHeaderGrade");
+      const elHeaderGradeLabel = document.getElementById("headerGradeLabel");
+
+      const elSidebarDrawer = document.getElementById("sidebarDrawer");
+      const elBtnOpenNavDrawer = document.getElementById("btnOpenNavDrawer");
+      const elBtnCloseNavDrawer = document.getElementById("btnCloseNavDrawer");
+      const elBtnDrawerSeeScore = document.getElementById("btnDrawerSeeScore");
+      const elBtnDrawerReset = document.getElementById("btnDrawerReset");
+      const elBtnReviewAnswers = document.getElementById("btnReviewAnswers");
+      const elBtnResetFromResult = document.getElementById("btnResetFromResult");
+
+      function openWelcomePopup() {
+        elWelcomePopup.classList.add("open");
+      }
+
+      function closeWelcomePopup() {
+        elWelcomePopup.classList.remove("open");
+      }
+
+      elBtnClosePopup.addEventListener("click", closeWelcomePopup);
+      elBtnStartQuiz.addEventListener("click", closeWelcomePopup);
+      elBtnOpenDonate.addEventListener("click", openWelcomePopup);
+      elWelcomePopup.addEventListener("click", function (e) {
+        if (e.target === elWelcomePopup) closeWelcomePopup();
+      });
+
+      elBtnOpenNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.add("mobile-open");
+      });
+
+      elBtnCloseNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.remove("mobile-open");
+      });
+
+      elSidebarDrawer.addEventListener("click", function (e) {
+        if (e.target === elSidebarDrawer) {
+          elSidebarDrawer.classList.remove("mobile-open");
+        }
+      });
+
+      function getCheckSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+      }
+
+      function getCrossSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+      }
+
+      function showResultScreen() {
+        isSubmitted = true;
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        let correct = 0;
+        let wrong = 0;
+        let empty = 0;
+
+        userAnswers.forEach(function (ans, idx) {
+          const correctIdx = decodeKey(questions[idx].k);
+          if (ans === null) {
+            empty++;
+          } else if (ans === correctIdx) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        });
+
+        const score = Math.round((correct / questions.length) * 100);
+        document.getElementById("scoreValue").textContent = score;
+        document.getElementById("correctCount").textContent = `${correct} Benar`;
+        document.getElementById("wrongCount").textContent = `${wrong} Salah`;
+        document.getElementById("emptyCount").textContent = `${empty} Kosong`;
+
+        let predicate = "Perlu Latihan Lagi";
+        if (score >= 90) predicate = "Sangat Memuaskan (مُمْتَاز)";
+        else if (score >= 75) predicate = "Tuntas & Baik (جَيِّد جِدًّا)";
+        else if (score >= 60) predicate = "Cukup Baik (جَيِّد)";
+        document.getElementById("gradePredicate").textContent = predicate;
+
+        elQuizMainGrid.style.display = "none";
+        elMobileToolbar.style.display = "none";
+        elResultScreen.classList.add("visible");
+        elHeaderGradeLabel.textContent = "Lihat Nilai";
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function returnToQuizReview(targetIndex) {
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+        currentIndex = typeof targetIndex === "number" ? targetIndex : 0;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function resetAll() {
+        questions = prepareQuizData(questionGroups);
+        currentIndex = 0;
+        userAnswers = new Array(questions.length).fill(null);
+        revealedQuestions = new Array(questions.length).fill(false);
+        isSubmitted = false;
+        studyMode = false;
+        elBtnToggleStudy.classList.remove("active");
+        elStudyBtnLabel.textContent = "Pembahasan";
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+
+        updateProgress();
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderNavGrid() {
+        elNavGrid.innerHTML = "";
+        questions.forEach(function (_, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "nav-num";
+          btn.textContent = idx + 1;
+          if (idx === currentIndex) btn.classList.add("current");
+
+          if (isSubmitted) {
+            const correctIdx = decodeKey(questions[idx].k);
+            if (userAnswers[idx] === correctIdx) {
+              btn.classList.add("graded-correct");
+            } else if (userAnswers[idx] !== null) {
+              btn.classList.add("graded-wrong");
+            }
+          } else if (userAnswers[idx] !== null) {
+            btn.classList.add("answered");
+          }
+
+          btn.addEventListener("click", function () {
+            currentIndex = idx;
+            elSidebarDrawer.classList.remove("mobile-open");
+            renderQuestion();
+          });
+          elNavGrid.appendChild(btn);
+        });
+      }
+
+      function updateProgress() {
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const pct = Math.round((answeredCount / questions.length) * 100);
+
+        elProgressFill.style.width = `${pct}%`;
+        elAnsweredLabel.textContent = `${answeredCount} / ${questions.length} Terjawab`;
+        elPercentLabel.textContent = `${pct}%`;
+
+        elMobileProgressFill.style.width = `${pct}%`;
+        elMobileAnsweredLabel.textContent = `${answeredCount}/${questions.length} Terjawab`;
+        elMobilePercentLabel.textContent = `${pct}%`;
+      }
+
+      function renderQuestion() {
+        const item = questions[currentIndex];
+        const correctIdx = decodeKey(item.k);
+        const selected = userAnswers[currentIndex];
+        const showKey = isSubmitted || studyMode || revealedQuestions[currentIndex];
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const allAnswered = answeredCount === questions.length;
+        const isLastQuestion = currentIndex === questions.length - 1;
+
+        elQuestionBadge.textContent = `Soal ${currentIndex + 1} dari ${questions.length}`;
+        elQuestionTopic.textContent = item.topic;
+
+        if (item.passageKey && passages[item.passageKey]) {
+          elPassageTitle.textContent = passages[item.passageKey].title;
+          elPassageBody.innerHTML = passages[item.passageKey].html;
+          elPassageBox.classList.add("visible");
+        } else {
+          elPassageBox.classList.remove("visible");
+          elPassageBody.innerHTML = "";
+        }
+
+        if (item.imageSrc) {
+          elQuestionImageBox.classList.add("visible");
+          elQuestionImageEl.style.display = "block";
+          elQuestionImageFallback.style.display = "none";
+          elQuestionImageHint.textContent = item.imageHint;
+          elQuestionImageEl.onerror = function () {
+            elQuestionImageEl.style.display = "none";
+            elQuestionImageFallback.style.display = "flex";
+          };
+          elQuestionImageEl.src = item.imageSrc;
+        } else {
+          elQuestionImageBox.classList.remove("visible");
+          elQuestionImageEl.src = "";
+        }
+
+        elQuestionText.innerHTML = item.q;
+
+        elOptionsList.innerHTML = "";
+        item.options.forEach(function (optText, optIdx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-item";
+
+          let statusIcon = "";
+
+          if (showKey) {
+            btn.classList.add("locked");
+            if (optIdx === correctIdx) {
+              btn.classList.add("correct");
+              statusIcon = getCheckSvg();
+            } else if (selected === optIdx && selected !== correctIdx) {
+              btn.classList.add("wrong");
+              statusIcon = getCrossSvg();
+            }
+          } else if (selected === optIdx) {
+            btn.classList.add("selected");
+          }
+
+          const rtlClass = item.rtlOptions ? " rtl-option" : "";
+          btn.innerHTML = `
+            <span class="option-letter">${letters[optIdx]}</span>
+            <span class="option-label${rtlClass}">${optText}</span>
+            <span class="option-status-icon">${statusIcon}</span>
+          `;
+
+          btn.addEventListener("click", function () {
+            if (isSubmitted) return;
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          });
+
+          elOptionsList.appendChild(btn);
+        });
+
+        if (!isSubmitted && (allAnswered || (isLastQuestion && selected !== null))) {
+          elFinishPromptText.textContent = allAnswered
+            ? `Seluruh ${questions.length} soal telah terjawab. Lanjut untuk melihat nilai akhir?`
+            : `Kamu sudah di soal terakhir (${answeredCount}/${questions.length} terjawab).`;
+          elFinishPrompt.classList.add("visible");
+        } else {
+          elFinishPrompt.classList.remove("visible");
+        }
+
+        if (showKey) {
+          elFormulaText.innerHTML = `Kaidah Kunci: ${item.formula}`;
+          elExplanationSteps.innerHTML = `<strong>Kunci (${letters[correctIdx]}):</strong> ${item.steps}`;
+          elExplanationBox.classList.add("visible");
+        } else {
+          elExplanationBox.classList.remove("visible");
+        }
+
+        elBtnPrev.disabled = currentIndex === 0;
+
+        if (isLastQuestion) {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.add("success");
+          elBtnNextLabel.textContent = "Lihat Nilai";
+        } else {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.remove("success");
+          elBtnNextLabel.textContent = "Selanjutnya";
+        }
+
+        renderNavGrid();
+      }
+
+      elBtnPrev.addEventListener("click", function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        }
+      });
+
+      elBtnNext.addEventListener("click", function () {
+        if (currentIndex < questions.length - 1) {
+          currentIndex++;
+          renderQuestion();
+        } else {
+          showResultScreen();
+        }
+      });
+
+      elBtnCheckSingle.addEventListener("click", function () {
+        revealedQuestions[currentIndex] = !revealedQuestions[currentIndex];
+        renderQuestion();
+      });
+
+      elBtnToggleStudy.addEventListener("click", function () {
+        studyMode = !studyMode;
+        elBtnToggleStudy.classList.toggle("active", studyMode);
+        elStudyBtnLabel.textContent = studyMode ? "Pembahasan Aktif" : "Pembahasan";
+        if (elResultScreen.classList.contains("visible")) {
+          returnToQuizReview(currentIndex);
+        } else {
+          renderQuestion();
+        }
+      });
+
+      elBtnHeaderGrade.addEventListener("click", showResultScreen);
+      elBtnPromptSeeScore.addEventListener("click", showResultScreen);
+      elBtnDrawerSeeScore.addEventListener("click", showResultScreen);
+
+      elBtnReviewAnswers.addEventListener("click", function () { returnToQuizReview(0); });
+      elBtnResetFromResult.addEventListener("click", resetAll);
+      elBtnDrawerReset.addEventListener("click", resetAll);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          if (elWelcomePopup.classList.contains("open")) {
+            closeWelcomePopup();
+            return;
+          }
+          if (elSidebarDrawer.classList.contains("mobile-open")) {
+            elSidebarDrawer.classList.remove("mobile-open");
+            return;
+          }
+        }
+        if (elWelcomePopup.classList.contains("open") || elResultScreen.classList.contains("visible")) return;
+
+        if (e.key === "ArrowRight") {
+          if (currentIndex < questions.length - 1) {
+            currentIndex++;
+            renderQuestion();
+          } else {
+            showResultScreen();
+          }
+        } else if (e.key === "ArrowLeft" && currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        } else if (!isSubmitted && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          const keyUpper = e.key.toUpperCase();
+          const optIdx = letters.indexOf(keyUpper);
+          if (optIdx !== -1) {
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          }
+        }
+      });
+
+      window.addEventListener("DOMContentLoaded", function () {
+        openWelcomePopup();
+      });
+
+      updateProgress();
+      renderQuestion();
+    })();
+  </script>
+</body>
+</html>
